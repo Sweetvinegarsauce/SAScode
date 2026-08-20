@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_master_class_height",
+  "source_file": "master.sas",
+  "source_blob_sha": "39dbde38b3baf35c9756122b11d292117076b83a",
+  "source_commit": "ed937ee7e78f8e244aaf0e1ac0bdab04d0772fe6",
+  "notes": "master.sas is a self-contained PROC PRINT against sashelp.class (the height variable), a built-in SAS sample dataset. Shipped verbatim, no edits required -- runs unmodified on Jenner."
+}
